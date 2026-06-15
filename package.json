@@ -1,0 +1,16 @@
+{
+  "name": "tetris-online",
+  "version": "2.0.0",
+  "description": "俄罗斯方块网络联机版",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
